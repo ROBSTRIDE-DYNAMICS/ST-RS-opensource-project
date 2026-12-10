@@ -1,0 +1,15 @@
+gitignore
+# ---- 编译输出 ----
+build/
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+# ---- AI文档 ----
+.claude/
