@@ -1,0 +1,27 @@
+      -------------------------------------------------------------------
+                       STM32CubeProgrammer v2.24.0                  
+      -------------------------------------------------------------------
+
+ST-LINK SN  : 0030001B3038511834333935
+ST-LINK FW  : V3J17M11B6S1
+Board       : STLINK-V3SET
+Voltage     : 3.29V
+SWD freq    : 3300 KHz
+Connect mode: Hot Plug
+Reset mode  : Software reset
+Device ID   : 0x44E
+Revision ID : Rev Y
+Device name : STM32C5x
+NVM size    : 512 KBytes (default)
+Device type : MCU
+Device CPU  : Cortex-M33
+BL Version  : 0x101
+Debug in Low Power mode enabled
+
+
+Reading 32-bit memory content
+  Size          : 4 Bytes
+  Address:      : 0x20001BBC
+0x20001BBC : 0000D5DE
+
+

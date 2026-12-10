@@ -1,0 +1,7 @@
+{
+  "cmake.configureOnOpen": false,
+  "C_Cpp.default.compileCommands": "${workspaceFolder}/build/debug/compile_commands.json",
+  "search.exclude": {
+    "**/build": true
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "R00: Connect without flashing (ST-LINK)",
+      "type": "stlinkgdbtarget",
+      "request": "launch",
+      "origin": "snippet",
+      "cwd": "${workspaceFolder}",
+      "deviceName": "STM32C552CET6",
+      "deviceCore": "Cortex-M33",
+      "serverInterface": "SWD",
+      "serverReset": "None",
+      "serverRtos": {
+        "enabled": false
+      },
+      "imagesAndSymbols": [
+        {
+          "symbolFileName": "${workspaceFolder}/build/debug/C552_R00.elf"
+        }
+      ],
+      "liveWatch": {
+        "enabled": true,
+        "samplesPerSecond": "4"
+      }
+    },
+    {
+      "name": "R00: Flash and debug (ST-LINK)",
+      "type": "stlinkgdbtarget",
+      "request": "launch",
+      "origin": "snippet",
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "R00: Build firmware",
+      "deviceName": "STM32C552CET6",
+      "deviceCore": "Cortex-M33",
+      "serverInterface": "SWD",
+      "serverInterfaceFrequency": "8000",
+      "serverVerify": true,
+      "serverRtos": {
+        "enabled": false
+      },
+      "runEntry": "main",
+      "imagesAndSymbols": [
+        {
+          "imageFileName": "${workspaceFolder}/build/debug/C552_R00.elf",
+          "symbolFileName": "${workspaceFolder}/build/debug/C552_R00.elf"
+        }
+      ],
+      "liveWatch": {
+        "enabled": true,
+        "samplesPerSecond": "4"
+      }
+    }
+  ]
+}
